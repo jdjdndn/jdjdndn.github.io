@@ -81,4 +81,4 @@ Allow: /
 User-agent: SeekrBot
 Allow: /
 
-Sitemap: https://jdjdndn.github.io/sitemap.xml
+Sitemap: https://zh.wcbblll.cc/sitemap.xml

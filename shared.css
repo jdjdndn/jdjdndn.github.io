@@ -1547,6 +1547,30 @@ a.btn-secondary:active,
   color: var(--primary);
 }
 
+/* ---- 条目伴链（反向互链 → 条目专属子站）：主行锚点不动，伴链独立成行 ----
+   普通 dofollow <a>（自有子域，不带 nofollow/sponsored）；成对条目整对不跨栏 */
+.ed-entry-pair {
+  break-inside: avoid;
+  border-bottom: 1px solid var(--border);
+}
+.ed-entry-sub {
+  display: block;
+  padding: 0 0 var(--space-3, 12px) 40px;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--font-size-xs, 12px);
+  color: var(--muted);
+  text-decoration: none;
+  min-height: 24px;
+}
+.ed-entry-sub:hover {
+  color: var(--primary);
+}
+/* 行底线移到 pair 上（伴链在边线之上）；无伴链条目视觉与原样一致 */
+.ed-entry-pair .ed-entry {
+  border-bottom: 0;
+}
+
 /* ---- 副刊侧栏条目：阅读型链接列表（demo .side-item） ---- */
 .ed-side-list {
   border-top: 1px solid var(--text);
