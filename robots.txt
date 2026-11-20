@@ -81,4 +81,4 @@ Allow: /
 User-agent: SeekrBot
 Allow: /
 
-Sitemap: https://zh.wcbblll.cc/sitemap.xml
+Sitemap: https://wcbblll.cc/sitemap.xml

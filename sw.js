@@ -1,4 +1,4 @@
-const CACHE_NAME = 'coupon-vmwlzitl2';
+const CACHE_NAME = 'coupon-vmwp4obmf';
 const PRECACHE = ['./', './index.html'];
 
 // 安装：预缓存核心文件
