@@ -1,4 +1,4 @@
-const CACHE_NAME = 'coupon-vmxvea9ap';
+const CACHE_NAME = 'coupon-vmxver9o4';
 const PRECACHE = ['./', './index.html'];
 
 // 安装：预缓存核心文件
