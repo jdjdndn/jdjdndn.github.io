@@ -12,18 +12,18 @@
     <meta name="robots" content="index, follow" />    <meta name="msvalidate.01" content="AB5C97BBF6194C70D6FAB81AD304C1EB" />
     <meta name="google-site-verification" content="RVKEnZ_3T6nBAuplL7b_2cgV7Iz1l0EpeKb6W6xADHw" />
     <meta name="theme-color" content="#A63A2B" />
-    <link rel="canonical" href="https://gw.wcbblll.cc/jingdong-pdd" />
+    <link rel="canonical" href="https://wcbblll.cc/jingdong-pdd" />
     <link rel="icon" href="favicon.ico" sizes="48x48" />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="apple-touch-icon" sizes="180x180" href="favicon.svg" />
-    <link rel="alternate" hreflang="zh-CN" href="https://gw.wcbblll.cc/jingdong-pdd" />
+    <link rel="alternate" hreflang="zh-CN" href="https://wcbblll.cc/jingdong-pdd" />
     <link rel="alternate" hreflang="x-default" href="https://wcbblll.cc/" />
     <link rel="alternate" type="text/plain" href="https://wcbblll.cc/llms.txt" title="站点摘要（供 AI 阅读）" />
     <meta name="google" content="notranslate" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://gw.wcbblll.cc/jingdong-pdd" />
+    <meta property="og:url" content="https://wcbblll.cc/jingdong-pdd" />
     <meta property="og:title" content="京东·淘宝·拼多多优惠券 — 电商红包秒杀 | 券宝" />
     <meta property="og:description" content="京东淘宝拼多多电商优惠券合集：京东秒杀、自营热卖、百亿补贴；淘宝领券中心、超级满减；拼多多福利券、地区购物补贴。页面按平台分区整理各会场入口与领券方式，一站聚合全网电商优惠，方便比价后下单，留意各会场的活动时间；活动力度与有效期以各平台活动页实际展示为准。" />
     <meta property="og:image" content="https://wcbblll.cc/og-image.png" />
@@ -47,8 +47,8 @@
       "name": "🛒 电商优惠",
       "description": "京东淘宝拼多多电商优惠券合集：京东秒杀、自营热卖、百亿补贴；淘宝领券中心、超级满减；拼多多福利券、地区购物补贴。页面按平台分区整理各会场入口与领券方式，一站聚合全网电商优惠，方便比价后下单，留意各会场的活动时间；活动力度与有效期以各平台活动页实际展示为准。",
       "datePublished": "2026-09-16",
-      "dateModified": "2026-12-20",
-      "url": "https://gw.wcbblll.cc/jingdong-pdd",
+      "dateModified": "2026-12-21",
+      "url": "https://wcbblll.cc/jingdong-pdd",
       "isPartOf": {
         "@type": "WebSite",
         "@id": "https://wcbblll.cc/#website",
@@ -67,7 +67,7 @@
       "@type": "BreadcrumbList",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://wcbblll.cc/" },
-        { "@type": "ListItem", "position": 2, "name": "电商优惠", "item": "https://gw.wcbblll.cc/jingdong-pdd" }
+        { "@type": "ListItem", "position": 2, "name": "电商优惠", "item": "https://wcbblll.cc/jingdong-pdd" }
       ]
     }
     </script>
@@ -252,6 +252,25 @@
       .faq-answer { padding: 0 20px 14px; font-size: 14px; color: var(--ink-2); line-height: 1.7; display: none; }
       .faq-question[aria-expanded="true"] + .faq-answer { display: block; }
 
+      /* 领取入口条目区（单一真源渲染；空则整块消隐） */
+      .entry-list { margin-top: 24px; }
+      .entry-list h2 { font-size: 18px; margin-bottom: 12px; }
+      .entry-row {
+        display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 12px;
+        background: var(--card); border: 1px solid var(--line); border-radius: 4px;
+        padding: 12px 16px; margin-bottom: 10px;
+      }
+      .entry-name { grid-column: 1; font-weight: 600; font-size: 15px; color: var(--ink); }
+      .entry-desc { grid-column: 1; font-size: 13px; color: var(--ink-2); }
+      .entry-go {
+        grid-column: 2; grid-row: 1 / 3; align-self: center;
+        padding: 6px 16px; border: 1px solid var(--accent); border-radius: 3px;
+        color: var(--accent); text-decoration: none; font-size: 13px; font-weight: 600;
+        white-space: nowrap;
+      }
+      .entry-go:hover { background: var(--accent); color: #fff; }
+      .entry-code { grid-column: 2; grid-row: 1 / 3; align-self: center; font-size: 13px; color: var(--accent); font-weight: 600; white-space: nowrap; }
+
       @media (prefers-reduced-motion: reduce) {
         * { transition: none !important; }
       }
@@ -272,11 +291,110 @@
       <div class="guide-card">
         <h2>📋 领取步骤</h2>
         <ol class="guide-steps">
-          <li><div><strong>复制口令码</strong> — 在本站找到想要的优惠，点击"复制口令"按钮</div></li>
-          <li><div><strong>打开App</strong> — 打开对应的App（美团/淘宝/京东等），口令码会自动识别</div></li>
-          <li><div><strong>领取优惠</strong> — 在活动页面领取红包或优惠券，下单时自动抵扣</div></li>
+          <li><div><strong>找到优惠</strong> — 在下方领取入口里浏览想要的优惠</div></li>
+          <li><div><strong>前往领取</strong> — 点击「前往 →」打开活动入口；口令条目复制口令后打开对应 App</div></li>
+          <li><div><strong>下单抵扣</strong> — 在活动页面领取红包或优惠券，下单时自动抵扣</div></li>
         </ol>
       </div>
+
+      <section class="entry-list" aria-label="领取入口">
+        <h2>🎁 领取入口 · 共 19 项</h2>
+        <div class="entry-row">
+          <span class="entry-name">京东外卖集合页</span>
+          <span class="entry-desc">京东外卖优惠入口，点外卖领红包更划算</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/yoourl-buy" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">小首页</span>
+          <span class="entry-desc">京东联盟小首页，精选优惠一站式直达</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/jd-buy-10" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">福利积分页</span>
+          <span class="entry-desc">京东福利积分页，签到攒积分兑好礼</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/jd-buy-11" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">限时优惠页</span>
+          <span class="entry-desc">京东限时优惠会场，大牌低价限时抢</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/jd-buy-3" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">精选商品页</span>
+          <span class="entry-desc">京东精选商品会场，品质好物优选推荐</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/jd-buy-8" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">京东秒杀</span>
+          <span class="entry-desc">京东秒杀会场，整点秒杀大牌低价</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/jd-buy-4" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">自营热卖</span>
+          <span class="entry-desc">京东自营热卖，正品保障送货快</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/jd-buy-5" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">实时热销</span>
+          <span class="entry-desc">京东实时热销榜，大家都在买的好物</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/jd-buy-2" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">京喜秒杀</span>
+          <span class="entry-desc">京喜秒杀会场，实惠好物超值价</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/jd-buy" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">热门清单榜</span>
+          <span class="entry-desc">京东热门清单榜，按场景挑选好物</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/jd-buy-6" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">优惠雷达</span>
+          <span class="entry-desc">京东优惠雷达，智能发现隐藏优惠</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/jd-buy-9" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">幸运转盘</span>
+          <span class="entry-desc">京东幸运转盘，抽奖赢优惠券好礼</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/jd-buy-7" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">多多福利券，天天有惊喜</span>
+          <span class="entry-desc">拼多多每日福利券，领券下单更优惠</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/yangkeduo-buy-5" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">地区购物补贴</span>
+          <span class="entry-desc">拼多多地区购物补贴，专属补贴更划算</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/yangkeduo-buy-4" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">领券中心</span>
+          <span class="entry-desc">拼多多领券中心，海量优惠券免费领</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/yangkeduo-buy-3" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">最优玩法</span>
+          <span class="entry-desc">拼多多最优玩法，教你怎么买更省</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/yangkeduo-buy" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">今日爆款推荐</span>
+          <span class="entry-desc">拼多多今日爆款推荐，热门好物低价抢</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/yangkeduo-buy-2" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">京东优惠线报</span>
+          <span class="entry-desc">京东超市优惠信息入口</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/jd-xianbao" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">京东易购</span>
+          <span class="entry-desc">京东超市购物优惠入口</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/jd-yigou" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+      </section>
 
       <div class="cta-box">
         <p>查看更多优惠活动</p>

@@ -12,18 +12,18 @@
     <meta name="robots" content="index, follow" />    <meta name="msvalidate.01" content="AB5C97BBF6194C70D6FAB81AD304C1EB" />
     <meta name="google-site-verification" content="RVKEnZ_3T6nBAuplL7b_2cgV7Iz1l0EpeKb6W6xADHw" />
     <meta name="theme-color" content="#A63A2B" />
-    <link rel="canonical" href="https://wm.wcbblll.cc/meituan-waimai" />
+    <link rel="canonical" href="https://wcbblll.cc/meituan-waimai" />
     <link rel="icon" href="favicon.ico" sizes="48x48" />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="apple-touch-icon" sizes="180x180" href="favicon.svg" />
-    <link rel="alternate" hreflang="zh-CN" href="https://wm.wcbblll.cc/meituan-waimai" />
+    <link rel="alternate" hreflang="zh-CN" href="https://wcbblll.cc/meituan-waimai" />
     <link rel="alternate" hreflang="x-default" href="https://wcbblll.cc/" />
     <link rel="alternate" type="text/plain" href="https://wcbblll.cc/llms.txt" title="站点摘要（供 AI 阅读）" />
     <meta name="google" content="notranslate" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://wm.wcbblll.cc/meituan-waimai" />
+    <meta property="og:url" content="https://wcbblll.cc/meituan-waimai" />
     <meta property="og:title" content="美团外卖红包 — 每天领取外卖优惠券 | 2026最新" />
     <meta property="og:description" content="美团外卖天天领红包，外卖美食优惠券合集。新客立减 20 元封顶，老客天天可领，覆盖大牌饮品券、超市便利店专场、零食水果等优惠；页面按品类整理口令码与领取入口，复制口令码打开美团 App 即可领取使用，注意红包的有效期与使用门槛，具体以美团活动页实际展示为准。" />
     <meta property="og:image" content="https://wcbblll.cc/og-image.png" />
@@ -47,8 +47,8 @@
       "name": "🍜 美团外卖红包",
       "description": "美团外卖天天领红包，外卖美食优惠券合集。新客立减 20 元封顶，老客天天可领，覆盖大牌饮品券、超市便利店专场、零食水果等优惠；页面按品类整理口令码与领取入口，复制口令码打开美团 App 即可领取使用，注意红包的有效期与使用门槛，具体以美团活动页实际展示为准。",
       "datePublished": "2026-09-16",
-      "dateModified": "2026-12-20",
-      "url": "https://wm.wcbblll.cc/meituan-waimai",
+      "dateModified": "2026-12-21",
+      "url": "https://wcbblll.cc/meituan-waimai",
       "isPartOf": {
         "@type": "WebSite",
         "@id": "https://wcbblll.cc/#website",
@@ -67,7 +67,7 @@
       "@type": "BreadcrumbList",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://wcbblll.cc/" },
-        { "@type": "ListItem", "position": 2, "name": "美团外卖红包", "item": "https://wm.wcbblll.cc/meituan-waimai" }
+        { "@type": "ListItem", "position": 2, "name": "美团外卖红包", "item": "https://wcbblll.cc/meituan-waimai" }
       ]
     }
     </script>
@@ -260,6 +260,25 @@
       .faq-answer { padding: 0 20px 14px; font-size: 14px; color: var(--ink-2); line-height: 1.7; display: none; }
       .faq-question[aria-expanded="true"] + .faq-answer { display: block; }
 
+      /* 领取入口条目区（单一真源渲染；空则整块消隐） */
+      .entry-list { margin-top: 24px; }
+      .entry-list h2 { font-size: 18px; margin-bottom: 12px; }
+      .entry-row {
+        display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 12px;
+        background: var(--card); border: 1px solid var(--line); border-radius: 4px;
+        padding: 12px 16px; margin-bottom: 10px;
+      }
+      .entry-name { grid-column: 1; font-weight: 600; font-size: 15px; color: var(--ink); }
+      .entry-desc { grid-column: 1; font-size: 13px; color: var(--ink-2); }
+      .entry-go {
+        grid-column: 2; grid-row: 1 / 3; align-self: center;
+        padding: 6px 16px; border: 1px solid var(--accent); border-radius: 3px;
+        color: var(--accent); text-decoration: none; font-size: 13px; font-weight: 600;
+        white-space: nowrap;
+      }
+      .entry-go:hover { background: var(--accent); color: #fff; }
+      .entry-code { grid-column: 2; grid-row: 1 / 3; align-self: center; font-size: 13px; color: var(--accent); font-weight: 600; white-space: nowrap; }
+
       @media (prefers-reduced-motion: reduce) {
         * { transition: none !important; }
       }
@@ -280,11 +299,55 @@
       <div class="guide-card">
         <h2>📋 领取步骤</h2>
         <ol class="guide-steps">
-          <li><div><strong>复制口令码</strong> — 在本站找到想要的优惠，点击"复制口令"按钮</div></li>
-          <li><div><strong>打开App</strong> — 打开对应的App（美团/淘宝/京东等），口令码会自动识别</div></li>
-          <li><div><strong>领取优惠</strong> — 在活动页面领取红包或优惠券，下单时自动抵扣</div></li>
+          <li><div><strong>找到优惠</strong> — 在下方领取入口里浏览想要的优惠</div></li>
+          <li><div><strong>前往领取</strong> — 点击「前往 →」打开活动入口；口令条目复制口令后打开对应 App</div></li>
+          <li><div><strong>下单抵扣</strong> — 在活动页面领取红包或优惠券，下单时自动抵扣</div></li>
         </ol>
       </div>
+
+      <section class="entry-list" aria-label="领取入口">
+        <h2>🎁 领取入口 · 共 8 项</h2>
+        <div class="entry-row">
+          <span class="entry-name">美团本地生活集合页</span>
+          <span class="entry-desc">美团外卖、团购、酒旅等本地生活优惠集合入口</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/kurl07-buy" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">京东外卖集合页</span>
+          <span class="entry-desc">京东外卖优惠入口，点外卖领红包更划算</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/yoourl-buy" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">本地生活集合页</span>
+          <span class="entry-desc">美团外卖、特惠洗车、京东家政等本地生活优惠集合入口</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/fxzb-buy" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">热门优惠券聚合</span>
+          <span class="entry-desc">全网热门优惠券聚合，涵盖外卖、购物、出行等多场景优惠</span>
+          <a class="entry-go" href="https://kzurl18.cn/tHj1ww" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">淘多鱼福利入口</span>
+          <span class="entry-desc">本地生活福利活动入口，优惠以活动页面为准</span>
+          <a class="entry-go" href="https://jgqzi.kzurl.net/?tj6qRkm8" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">沃尔玛网上超市</span>
+          <span class="entry-desc">沃尔玛网上超市优惠入口</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/walmart-buy" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">饿了么新</span>
+          <span class="entry-desc">饿了么外卖点餐优惠入口</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/eleme-new" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">美团外卖新</span>
+          <span class="entry-desc">美团外卖红包领取入口</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/meituan-waimai-new" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+      </section>
 
       <div class="cta-box">
         <p>查看更多优惠活动</p>

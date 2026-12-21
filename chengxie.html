@@ -12,18 +12,18 @@
     <meta name="robots" content="index, follow" />    <meta name="msvalidate.01" content="AB5C97BBF6194C70D6FAB81AD304C1EB" />
     <meta name="google-site-verification" content="RVKEnZ_3T6nBAuplL7b_2cgV7Iz1l0EpeKb6W6xADHw" />
     <meta name="theme-color" content="#A63A2B" />
-    <link rel="canonical" href="https://chuxing.wcbblll.cc/chengxie" />
+    <link rel="canonical" href="https://wcbblll.cc/chengxie" />
     <link rel="icon" href="favicon.ico" sizes="48x48" />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="apple-touch-icon" sizes="180x180" href="favicon.svg" />
-    <link rel="alternate" hreflang="zh-CN" href="https://chuxing.wcbblll.cc/chengxie" />
+    <link rel="alternate" hreflang="zh-CN" href="https://wcbblll.cc/chengxie" />
     <link rel="alternate" hreflang="x-default" href="https://wcbblll.cc/" />
     <link rel="alternate" type="text/plain" href="https://wcbblll.cc/llms.txt" title="站点摘要（供 AI 阅读）" />
     <meta name="google" content="notranslate" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://chuxing.wcbblll.cc/chengxie" />
+    <meta property="og:url" content="https://wcbblll.cc/chengxie" />
     <meta property="og:title" content="携程旅行优惠 — 酒店·机票·门票·签证 | 2026最新" />
     <meta property="og:description" content="携程旅行优惠合集：酒店预订、特价机票、景点门票、美食优惠、签证办理、租车服务、跟团游。页面按业务类型整理各活动入口与使用方式，复制链接打开携程 App 即可查看并使用对应优惠，出行前可先规划行程再领券；价格、库存与退改规则以携程活动页实际展示为准。" />
     <meta property="og:image" content="https://wcbblll.cc/og-image.png" />
@@ -47,8 +47,8 @@
       "name": "🏨 携程旅行",
       "description": "携程旅行优惠合集：酒店预订、特价机票、景点门票、美食优惠、签证办理、租车服务、跟团游。页面按业务类型整理各活动入口与使用方式，复制链接打开携程 App 即可查看并使用对应优惠，出行前可先规划行程再领券；价格、库存与退改规则以携程活动页实际展示为准。",
       "datePublished": "2026-09-16",
-      "dateModified": "2026-12-20",
-      "url": "https://chuxing.wcbblll.cc/chengxie",
+      "dateModified": "2026-12-21",
+      "url": "https://wcbblll.cc/chengxie",
       "isPartOf": {
         "@type": "WebSite",
         "@id": "https://wcbblll.cc/#website",
@@ -67,7 +67,7 @@
       "@type": "BreadcrumbList",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://wcbblll.cc/" },
-        { "@type": "ListItem", "position": 2, "name": "携程旅行", "item": "https://chuxing.wcbblll.cc/chengxie" }
+        { "@type": "ListItem", "position": 2, "name": "携程旅行", "item": "https://wcbblll.cc/chengxie" }
       ]
     }
     </script>
@@ -252,6 +252,25 @@
       .faq-answer { padding: 0 20px 14px; font-size: 14px; color: var(--ink-2); line-height: 1.7; display: none; }
       .faq-question[aria-expanded="true"] + .faq-answer { display: block; }
 
+      /* 领取入口条目区（单一真源渲染；空则整块消隐） */
+      .entry-list { margin-top: 24px; }
+      .entry-list h2 { font-size: 18px; margin-bottom: 12px; }
+      .entry-row {
+        display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 12px;
+        background: var(--card); border: 1px solid var(--line); border-radius: 4px;
+        padding: 12px 16px; margin-bottom: 10px;
+      }
+      .entry-name { grid-column: 1; font-weight: 600; font-size: 15px; color: var(--ink); }
+      .entry-desc { grid-column: 1; font-size: 13px; color: var(--ink-2); }
+      .entry-go {
+        grid-column: 2; grid-row: 1 / 3; align-self: center;
+        padding: 6px 16px; border: 1px solid var(--accent); border-radius: 3px;
+        color: var(--accent); text-decoration: none; font-size: 13px; font-weight: 600;
+        white-space: nowrap;
+      }
+      .entry-go:hover { background: var(--accent); color: #fff; }
+      .entry-code { grid-column: 2; grid-row: 1 / 3; align-self: center; font-size: 13px; color: var(--accent); font-weight: 600; white-space: nowrap; }
+
       @media (prefers-reduced-motion: reduce) {
         * { transition: none !important; }
       }
@@ -272,11 +291,100 @@
       <div class="guide-card">
         <h2>📋 领取步骤</h2>
         <ol class="guide-steps">
-          <li><div><strong>复制口令码</strong> — 在本站找到想要的优惠，点击"复制口令"按钮</div></li>
-          <li><div><strong>打开App</strong> — 打开对应的App（美团/淘宝/京东等），口令码会自动识别</div></li>
-          <li><div><strong>领取优惠</strong> — 在活动页面领取红包或优惠券，下单时自动抵扣</div></li>
+          <li><div><strong>找到优惠</strong> — 在下方领取入口里浏览想要的优惠</div></li>
+          <li><div><strong>前往领取</strong> — 点击「前往 →」打开活动入口；口令条目复制口令后打开对应 App</div></li>
+          <li><div><strong>下单抵扣</strong> — 在活动页面领取红包或优惠券，下单时自动抵扣</div></li>
         </ol>
       </div>
+
+      <section class="entry-list" aria-label="领取入口">
+        <h2>🎁 领取入口 · 共 17 项</h2>
+        <div class="entry-row">
+          <span class="entry-name">携程老友会，0购物0自费，100%严选安心服务！</span>
+          <span class="entry-desc">中老年旅游专属，0购物0自费，严选安心服务</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/ctrip-url-17" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">携程酒店，支持全球酒店预订！</span>
+          <span class="entry-desc">全球酒店预订</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/ctrip-url-13" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">携程酒店预售，爆款首选</span>
+          <span class="entry-desc">酒店预售爆款，提前订更优惠</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/ctrip-url-4" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">携程门票，当天可定！随买随玩！</span>
+          <span class="entry-desc">景点门票当天可定，随买随玩</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/ctrip-url-15" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">携程美食林！</span>
+          <span class="entry-desc">目的地美食餐厅推荐预订</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/ctrip-url-5" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">携程玩乐，当天可定！随买随玩！</span>
+          <span class="entry-desc">当地玩乐项目当天可定</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/ctrip-url-9" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">携程换汇，畅游全球。银行多，免预约，快速取钞！</span>
+          <span class="entry-desc">外币兑换，免预约快速取钞</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/ctrip-url-10" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">携程机票，国内国际机票预订！</span>
+          <span class="entry-desc">国内国际机票预订</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/ctrip-url" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">携程火车票，国内火车票随时预定！</span>
+          <span class="entry-desc">国内火车票随时预定</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/ctrip-url-11" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">携程专车，国内国际接机不用等！</span>
+          <span class="entry-desc">接送机专车，国内国际不用等</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/ctrip-url-12" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">携程汽车票，畅游到站无忧</span>
+          <span class="entry-desc">汽车票查询预订</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/ctrip-url-6" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">携程租车，海量车型任君挑选！</span>
+          <span class="entry-desc">自驾租车，海量车型任选</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/ctrip-url-3" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">携程自由行，支持预订全球自由行！</span>
+          <span class="entry-desc">全球自由行机+酒预订</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/ctrip-url-2" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">携程跟团游，一站式团队旅游服务，安全有保障！</span>
+          <span class="entry-desc">跟团游一站式服务，安全有保障</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/ctrip-url-14" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">携程助您签证无忧！在线办理，拒签全退！</span>
+          <span class="entry-desc">签证在线办理，拒签全退</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/ctrip-url-8" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">搜索全球旅行必买好物</span>
+          <span class="entry-desc">全球旅行必买好物严选商城</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/ctrip-url-16" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+        <div class="entry-row">
+          <span class="entry-name">1V1定制|在线比价|代订资源|行程无忧</span>
+          <span class="entry-desc">定制师1V1服务，在线比价，代订资源</span>
+          <a class="entry-go" href="https://ln.wcbblll.cc/ctrip-url-7" target="_blank" rel="nofollow noopener noreferrer">前往 →</a>
+        </div>
+      </section>
 
       <div class="cta-box">
         <p>查看更多优惠活动</p>
